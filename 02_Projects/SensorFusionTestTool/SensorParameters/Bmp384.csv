@@ -1,0 +1,2 @@
+Barometer Model; Offset, [Pa]; Noise, [Pa/sqrt(Hz)]; Rate, [Hz]
+BMP384         ;           65;                 0.24;         25

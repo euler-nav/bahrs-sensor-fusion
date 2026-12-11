@@ -1,0 +1,2 @@
+Magnetometer Model; Offset, [G]; Scale Factor, [-]; Misalignment, [-]; White Noise, [G/sqrt(Hz)]; Bias Instability; Rate, [Hz]
+MMC5983           ;      0.0003;              0.02;              0.02;                    0.0004;              0.0;         10

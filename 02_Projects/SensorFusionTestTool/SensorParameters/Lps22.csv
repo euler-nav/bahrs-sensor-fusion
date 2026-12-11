@@ -1,0 +1,2 @@
+Barometer Model; Offset, [Pa]; Noise, [Pa/sqrt(Hz)]; Rate, [Hz]
+LPS22         ;           50;                 0.34;         25

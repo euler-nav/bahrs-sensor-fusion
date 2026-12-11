@@ -1,0 +1,2 @@
+Barometer Model; Offset, [Pa]; Noise, [Pa/sqrt(Hz)]; Rate, [Hz]
+ICP20100       ;           20;                 0.1;         25

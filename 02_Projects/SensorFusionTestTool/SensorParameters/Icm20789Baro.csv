@@ -1,0 +1,2 @@
+Barometer Model; Offset, [Pa]; Noise, [Pa/sqrt(Hz)]; Rate, [Hz]
+ICM20789       ;          150;                 2.0;         25

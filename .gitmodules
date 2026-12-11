@@ -1,0 +1,3 @@
+[submodule "99_3rd_party/open-aided-navigation"]
+	path = 99_3rd_party/open-aided-navigation
+	url = https://github.com/fedorbaklanov/open-aided-navigation.git
