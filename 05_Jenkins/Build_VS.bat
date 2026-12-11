@@ -11,4 +11,4 @@ set BUILD_VARIANT=%1
 :: Note that MSBuild.exe shall be in system path
 MSBuild.exe %SOLUTION_FILE% -t:rebuild -p:Configuration=%BUILD_VARIANT%
 
-endlocal
+endlocal & exit /b %ERRORLEVEL%

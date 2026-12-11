@@ -96,14 +96,12 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="..\Library\CBahrsCsvWriter.cpp" />
-    <ClCompile Include="..\Library\CCsvWriter.cpp" />
     <ClCompile Include="..\Library\CInputReader.cpp" />
     <ClCompile Include="..\Library\CMagneticHeadingCsvWriter.cpp" />
     <ClCompile Include="BahrsSystemSimulation.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\Library\CBahrsCsvWriter.h" />
-    <ClInclude Include="..\Library\CCsvWriter.h" />
     <ClInclude Include="..\Library\CInputReader.h" />
     <ClInclude Include="..\Library\CMagneticHeadingCsvWriter.h" />
   </ItemGroup>

@@ -93,6 +93,9 @@
     <ClCompile Include="..\..\..\01_Library\src\CVerticalChannelMonitor.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\..\01_Library\src\CCsvWriter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\..\01_Library\api\BahrsFilterApi.h">
@@ -183,6 +186,9 @@
       <Filter>Header Files\public</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\01_Library\src\CVerticalChannelMonitor.h">
+      <Filter>Header Files\private</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\..\01_Library\src\CCsvWriter.h">
       <Filter>Header Files\private</Filter>
     </ClInclude>
     <ClInclude Include="..\..\..\01_Library\api\CButterworthLowPassFilter2.h">

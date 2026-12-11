@@ -21,15 +21,9 @@
     <ClCompile Include="..\Library\CInputReader.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\Library\CCsvWriter.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\Library\CInputReader.h">
-      <Filter>Header Files</Filter>
-    </ClInclude>
-    <ClInclude Include="..\Library\CCsvWriter.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

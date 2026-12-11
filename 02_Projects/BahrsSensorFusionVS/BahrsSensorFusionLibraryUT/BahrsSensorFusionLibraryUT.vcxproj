@@ -31,7 +31,6 @@
     <ExternalIncludePath>..\..\..\99_3rd_party\eigen-3.4.0;$(VC_IncludePath);$(WindowsSDK_IncludePath);</ExternalIncludePath>
   </PropertyGroup>
   <ItemGroup>
-    <ClCompile Include="..\Library\CCsvWriter.cpp" />
     <ClCompile Include="CAttitudeMonitorUT.cpp" />
     <ClCompile Include="CBahrsFilterUT.cpp" />
     <ClCompile Include="CBarometerMonitorUT.cpp" />

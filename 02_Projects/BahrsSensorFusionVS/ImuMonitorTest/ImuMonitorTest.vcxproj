@@ -95,12 +95,10 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="..\Library\CCsvWriter.cpp" />
     <ClCompile Include="..\Library\CInputReader.cpp" />
     <ClCompile Include="ImuMonitorTest.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\Library\CCsvWriter.h" />
     <ClInclude Include="..\Library\CInputReader.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

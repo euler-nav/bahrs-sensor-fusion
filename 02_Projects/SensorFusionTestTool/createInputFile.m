@@ -64,12 +64,14 @@ function createInputFile(objSensors, objConfig)
                     case SensorId.ICM20789BARO2
                         fprintf(fileId, '%d;%d;%1.8e;\n', timeUs, sensorId,...
                                                           objSensors{indexInObjSensors}.signal(1, indexInArray));
-                    case {SensorId.MMC5983, SensorId.BMM350, SensorId.LIS3MDL}
+                    case {SensorId.BMM150X1, SensorId.BMM150X2, SensorId.MMC5983, SensorId.BMM350, SensorId.LIS3MDL}
                         fprintf(fileId, '%d;%d;%1.8e;%1.8e;%1.8e;\n', timeUs, sensorId,...
                                                                       objSensors{indexInObjSensors}.signal(1, indexInArray),...
                                                                       objSensors{indexInObjSensors}.signal(2, indexInArray),...
                                                                       objSensors{indexInObjSensors}.signal(3, indexInArray));
                     otherwise
+                        fclose(fileId);
+                        error('createInputFile:UnsupportedSensorId', 'Unsupported sensor ID %d', sensorId);
                 end
 
                 nextIndexInArray(indexInObjSensors) = nextIndexInArray(indexInObjSensors) + 1;

@@ -5,6 +5,9 @@
 #ifndef C_CSV_WRITER_H
 #define C_CSV_WRITER_H
 
+// Desktop-only helper backing the monitors' debug output; compiled out on embedded targets.
+#ifdef _MSC_VER
+
 #include <fstream>
 #include <string>
 #include <vector>
@@ -26,5 +29,7 @@ protected:
 private:
 
 };
+
+#endif // _MSC_VER
 
 #endif // C_CSV_WRITER_H

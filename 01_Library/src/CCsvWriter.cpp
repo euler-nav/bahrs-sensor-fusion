@@ -3,6 +3,9 @@
 /// @copyright Copyright 2026. AMS Advanced Air Mobility Sensors UG. All rights reserved.
 
 #include "CCsvWriter.h"
+
+#ifdef _MSC_VER
+
 #include <iostream>
 
 CCsvWriter::CCsvWriter(const string& korFilename, const vector<string>& korColumnNames)
@@ -36,3 +39,5 @@ bool CCsvWriter::IsOpen()
 {
   return oFile_.is_open();
 }
+
+#endif // _MSC_VER

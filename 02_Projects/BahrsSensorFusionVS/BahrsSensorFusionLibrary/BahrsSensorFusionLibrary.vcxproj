@@ -24,6 +24,7 @@
     <ClCompile Include="..\..\..\01_Library\src\CMagneticHeadingMonitor.cpp" />
     <ClCompile Include="..\..\..\01_Library\src\CBlockMatrixMap.cpp" />
     <ClCompile Include="..\..\..\01_Library\src\CClosedLoopErrorStateKf.cpp" />
+    <ClCompile Include="..\..\..\01_Library\src\CCsvWriter.cpp" />
     <ClCompile Include="..\..\..\01_Library\src\CImuMonitor.cpp" />
     <ClCompile Include="..\..\..\01_Library\src\CLowPassFilter.cpp" />
     <ClCompile Include="..\..\..\01_Library\src\CMagneticHeadingFilter.cpp" />
@@ -60,6 +61,7 @@
     <ClInclude Include="..\..\..\01_Library\src\CMagneticHeadingMonitor.h" />
     <ClInclude Include="..\..\..\01_Library\src\CBlockMatrixMap.h" />
     <ClInclude Include="..\..\..\01_Library\src\CClosedLoopErrorStateKf.h" />
+    <ClInclude Include="..\..\..\01_Library\src\CCsvWriter.h" />
     <ClInclude Include="..\..\..\01_Library\src\CImuMonitor.h" />
     <ClInclude Include="..\..\..\01_Library\src\CJosephFormBasedFilter.h" />
     <ClInclude Include="..\..\..\01_Library\src\CMagneticHeadingFilter.h" />
@@ -120,7 +122,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions);_USE_MATH_DEFINES;BAHRS_FILTER_COUNT=(3U)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>..\Library;..\..\..\01_Library\api;..\..\..\01_Library\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\..\..\01_Library\api;..\..\..\01_Library\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <LanguageStandard_C>stdc11</LanguageStandard_C>
       <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
       <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
@@ -140,7 +142,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_CONSOLE;%(PreprocessorDefinitions);_USE_MATH_DEFINES;BAHRS_FILTER_COUNT=(3U)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>..\Library;..\..\..\01_Library\api;..\..\..\01_Library\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\..\..\01_Library\api;..\..\..\01_Library\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <LanguageStandard_C>stdc11</LanguageStandard_C>
       <TreatWarningAsError>true</TreatWarningAsError>
       <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>

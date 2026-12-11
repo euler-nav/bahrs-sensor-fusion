@@ -1,3 +1,3 @@
 Sensor Type; Offset; Scale Factor; Misalignment; White Noise X; White Noise Y; White Noise Z; Bias Instability X; Bias Instability Y; Bias Instability Z; Rate, [Hz]
 GYRO       ;   0.02;        0.02;        0.02;        0.0002;         0.0002;         0.0002;         0.0003;              0.0003;              0.0003;             200
-ACCEL      ;    0.3;        0.02;        0.02;        0.0707;          0.0707;          0.0707;          0.003;               0.003;               0.003;              200
+ACCEL      ;    0.3;        0.02;        0.02;        0.015;          0.015;          0.015;          0.003;               0.003;               0.003;              200
